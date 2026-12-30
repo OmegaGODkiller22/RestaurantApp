@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="olimpo_negro">#0D0D0F</color>
+    <color name="olimpo_superficie">#17161B</color>
+    <color name="oro_griego">#E6B84C</color>
+    <color name="oro_suave">#F3D58D</color>
+    <color name="marmol_texto">#F6F2E9</color>
+    <color name="bronce_borde">#7A5C1E</color>
+</resources>

@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.RestaurantApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/olimpo_negro</item>
+        <item name="colorPrimary">@color/oro_griego</item>
+        <item name="android:textColor">@color/marmol_texto</item>
+    </style>
+
+    <style name="Theme.RestaurantApp" parent="Base.Theme.RestaurantApp" />
+</resources>
